@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TVK - Tamilaga Vettri Kazhagam | Global Digital Movement</title>
+    
+    <!-- SEO & Performance -->
+    <meta name="description" content="Together for a Stronger Tamil Nadu. Official digital movement platform of Tamilaga Vettri Kazhagam (TVK).">
+    <meta name="keywords" content="TVK, Tamilaga Vettri Kazhagam, Digital Movement, Tamil Nadu, Politics, Volunteer">
+    <meta name="author" content="Tamilaga Vettri Kazhagam">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/webp" href="images/7f9151231551781.688b2e683d71f.webp">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tvk-movement.org/">
+    <meta property="og:title" content="TVK - Tamilaga Vettri Kazhagam | Digital Movement">
+    <meta property="og:description" content="Join the digital movement to build a prosperous, inclusive, and forward-thinking Tamil Nadu.">
+    <meta property="og:image" content="https://tvk-movement.org/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="TVK - Tamilaga Vettri Kazhagam | Digital Movement">
+    <meta property="twitter:description" content="Join the digital movement to build a prosperous, inclusive, and forward-thinking Tamil Nadu.">
+
+    <!-- Preconnect & Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Noto+Sans+Tamil:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Icons (Lucide via CDN) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "PoliticalParty",
+      "name": "Tamilaga Vettri Kazhagam",
+      "alternateName": "TVK",
+      "url": "https://tvk-movement.org/",
+      "logo": "https://tvk-movement.org/logo.png"
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Loading Animation -->
+    <div id="loader" class="loader-wrapper">
+        <img src="images/preloader-logo.jpg" alt="TVK Loading..." class="loader-img-logo" onerror="this.src='images/7f9151231551781.688b2e683d71f.webp'">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="topbar-marquee">
+            <div class="marquee-content">
+                <span>🔥 Join TVK Virtual Warriors Today &bull; Digital Monitoring &bull; Cyber Protection &bull; Volunteer Network &bull; Real-Time Reporting &bull; Together We Build a Better Tomorrow</span>
+                <span>🔥 Join TVK Virtual Warriors Today &bull; Digital Monitoring &bull; Cyber Protection &bull; Volunteer Network &bull; Real-Time Reporting &bull; Together We Build a Better Tomorrow</span>
+                <span>🔥 Join TVK Virtual Warriors Today &bull; Digital Monitoring &bull; Cyber Protection &bull; Volunteer Network &bull; Real-Time Reporting &bull; Together We Build a Better Tomorrow</span>
+            </div>
+        </div>
+        <div class="header-container">
+            <a href="#" class="logo">
+                <img src="images/7f9151231551781.688b2e683d71f.webp" alt="TVK Logo" class="logo-img">
+                <span class="text-gradient">TVK</span>
+            </a>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#home" class="active" data-en="Home" data-ta="முகப்பு">Home</a>
+                <a href="#about" data-en="About" data-ta="பற்றி">About</a>
+                <a href="#services" data-en="Services" data-ta="சேவைகள்">Services</a>
+                <a href="#workflow" data-en="Workflow" data-ta="பணிமுறை">Workflow</a>
+                <a href="#monitoring" data-en="Monitoring" data-ta="கண்காணிப்பு">Monitoring</a>
+                <a href="#volunteers" data-en="Volunteers" data-ta="தொண்டர்கள்">Volunteers</a>
+                <a href="#contact" data-en="Contact" data-ta="தொடர்புக்கு">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="lang-switch-wrapper">
+                    <span class="lang-text active" id="lang-text-en">EN</span>
+                    <label class="switch" title="Switch Language">
+                        <input type="checkbox" id="lang-toggle-checkbox">
+                        <span class="slider round"></span>
+                    </label>
+                    <span class="lang-text" id="lang-text-ta">தமிழ்</span>
+                </div>
+                
+                <button class="icon-btn" id="theme-toggle" title="Toggle Light/Dark Mode">
+                    <i data-lucide="sun" id="theme-icon"></i>
+                </button>
+                <button class="btn btn-primary header-cta" onclick="openGrievanceModal()">
+                    <span data-en="Submit Grievance" data-ta="குறை பதிவு">Submit Grievance</span>
+                </button>
+                <button class="menu-btn" id="menu-btn">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- Optional Cinematic Background Video -->
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-content reveal-scale">
+            <div class="hero-badge" data-en="Global Digital Movement Platform" data-ta="உலகளாவிய டிஜிட்டல் இயக்க தளம்">Global Digital Movement Platform</div>
+            
+            <h1 class="text-gradient cinzel-font" data-en="A New Dawn For Tamil Nadu" data-ta="தமிழ்நாட்டிற்கான புதிய விடியல்">
+                A New Dawn For Tamil Nadu
+            </h1>
+            
+            <p class="hero-subtitle" data-en="Join the movement to build a prosperous, inclusive, and forward-thinking state. Empowering citizens through political tech." data-ta="வளமான, அனைவரையும் உள்ளடக்கிய, முன்னோக்கிய மாநிலத்தை உருவாக்க இந்த இயக்கத்தில் இணையுங்கள்.">
+                Join the movement to build a prosperous, inclusive, and forward-thinking state. Empowering citizens through political tech.
+            </p>
+            
+            <!-- Statistics Counter -->
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <h3 class="counter cinzel-font" data-target="38">0</h3>
+                    <p data-en="Districts Reached" data-ta="மாவட்டங்கள்">Districts Reached</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter cinzel-font" data-target="25000">0</h3>
+                    <p data-en="Virtual Warriors" data-ta="மெய்நிகர் போராளிகள்">Virtual Warriors</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter cinzel-font" data-target="150">0</h3>
+                    <p data-en="Global Communities" data-ta="உலகளாவிய சமூகங்கள்">Global Communities</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span data-en="Scroll" data-ta="கீழே">Scroll</span>
+            <div class="mouse-icon">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Actions Section (Dedicated Button Section) -->
+    <section class="quick-actions-section section-padding" style="background: var(--bg-secondary); border-bottom: 1px solid var(--border-color);">
+        <div class="container text-center reveal">
+            <div class="quick-actions-container" style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;">
+                <button class="btn action-btn-red premium-hover" onclick="openGrievanceModal()">
+                    <span data-en="Submit Your Grievance" data-ta="உங்கள் குறைகளை சமர்ப்பிக்க">Submit Your Grievance</span>
+                </button>
+                <a href="#track" class="btn action-btn-gold premium-hover">
+                    <span data-en="Track Complaint Status" data-ta="புகார் நிலையை கண்காணிக்க">Track Complaint Status</span>
+                </a>
+                <a href="#volunteers" class="btn action-btn-glass premium-hover">
+                    <span data-en="Join as Volunteer" data-ta="தொண்டராக இணையுங்கள்">Join as Volunteer</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Social Bar -->
+    <div class="floating-social-bar">
+        <a href="#" class="social-icon facebook" title="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7.5v4H10V22h4v-8.5z"/></svg>
+        </a>
+        <a href="#" class="social-icon whatsapp" title="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        </a>
+        <a href="#" class="social-icon youtube" title="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.5 12 3.5 12 3.5s-7.505 0-9.377.55a3.016 3.016 0 0 0-2.122 2.136C0 8.07 0 12 0 12s0 3.93.498 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.55 9.377.55 9.377.55s7.505 0 9.377-.55a3.016 3.016 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        </a>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container grid grid-2">
+            <div class="about-content reveal">
+                <div class="section-header align-left">
+                    <span class="sub-heading" data-en="Who We Are" data-ta="நாங்கள் யார்">Who We Are</span>
+                    <h2 class="section-title text-gradient cinzel-font" data-en="Mission & Vision" data-ta="எங்கள் தொலைநோக்கு மற்றும் பணி">Mission & Vision</h2>
+                </div>
+                <p data-en="Tamilaga Vettri Kazhagam (TVK) is not just a political party; it's a futuristic global movement. We harness digital technologies, transparency, and grassroots engagement to secure our future." data-ta="தமிழக வெற்றி கழகம் (TVK) ஒரு அரசியல் கட்சி மட்டுமல்ல; இது ஒரு எதிர்கால உலகளாவிய இயக்கம். நமது எதிர்காலத்தைப் பாதுகாக்க டிஜிட்டல் தொழில்நுட்பங்கள், வெளிப்படைத்தன்மை மற்றும் அடிமட்ட ஈடுபாட்டைப் பயன்படுத்துகிறோம்.">
+                    Tamilaga Vettri Kazhagam (TVK) is not just a political party; it's a futuristic global movement. We harness digital technologies, transparency, and grassroots engagement to secure our future.
+                </p>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h4 data-en="Core Values" data-ta="முக்கிய மதிப்புகள்">Core Values</h4>
+                        <p data-en="Integrity, Transparency, and Inclusive Growth." data-ta="நேர்மை, வெளிப்படைத்தன்மை மற்றும் அனைவரையும் உள்ளடக்கிய வளர்ச்சி.">Integrity, Transparency, and Inclusive Growth.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h4 data-en="Leadership Philosophy" data-ta="தலைமைத்துவம்">Leadership Philosophy</h4>
+                        <p data-en="Empowering citizens to become leaders in their communities." data-ta="குடிமக்கள் தங்கள் சமூகங்களில் தலைவர்களாக அதிகாரம் அளித்தல்.">Empowering citizens to become leaders in their communities.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-image-wrapper reveal-right delay-2">
+                <div class="glass-card about-image" style="padding: 0; background: transparent; border: none; box-shadow: none;">
+                    <img src="images/vijay.jpg" alt="Thalapathy Vijay" style="width: 100%; height: auto; max-height: 500px; object-fit: contain; filter: drop-shadow(0 10px 20px rgba(0,0,0,0.5));">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership Section -->
+    <section id="leadership" class="section-padding bg-darker">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="sub-heading" data-en="Our Leaders" data-ta="எங்கள் தலைவர்கள்">Our Leaders</span>
+                <h2 class="section-title text-gradient cinzel-font" data-en="Our Leadership" data-ta="எங்கள் தலைமை">Our Leadership</h2>
+            </div>
+
+            <div class="grid grid-3">
+                <!-- Leader 1 -->
+                <div class="leader-card reveal delay-1">
+                    <div class="leader-badge animate-pulse" data-en="TVK PRESIDENT" data-ta="TVK தலைவர்">TVK PRESIDENT</div>
+                    <div class="leader-img-wrapper">
+                        <!-- Use placeholder or actual image name later -->
+                        <img src="images/tvk-vijay-png-hd-cutout-banner-754.png" alt="C. Joseph Vijay" class="leader-img">
+                    </div>
+                    <div class="leader-info">
+                        <h3 data-en="C. Joseph Vijay" data-ta="சி. ஜோசப் விஜய்">C. Joseph Vijay</h3>
+                        <span class="leader-role" data-en="TVK PRESIDENT" data-ta="TVK தலைவர்">TVK PRESIDENT</span>
+                        <div class="leader-quote" data-en='"Tamil Nadu&apos;s change is in the hands of Tamil people"' data-ta='"தமிழ்நாட்டின் மாற்றம் தமிழ் மக்களின் கைகளில் உள்ளது"'>
+                            "Tamil Nadu's change is in the hands of Tamil people"
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Leader 2 -->
+                <div class="leader-card reveal delay-2">
+                    <div class="leader-badge animate-pulse" data-en="TVK GENERAL SECRETARY" data-ta="TVK பொதுச்செயலாளர்">TVK GENERAL SECRETARY</div>
+                    <div class="leader-img-wrapper">
+                        <img src="images/ananth.webp" alt="N. Anand" class="leader-img">
+                    </div>
+                    <div class="leader-info">
+                        <h3 data-en="N. Anand" data-ta="என். ஆனந்த்">N. Anand</h3>
+                        <span class="leader-role" data-en="TVK GENERAL SECRETARY & MINISTER" data-ta="TVK பொதுச்செயலாளர் & அமைச்சர்">TVK GENERAL SECRETARY & MINISTER</span>
+                        <div class="leader-quote" data-en='"Rural development and people&apos;s welfare are our priority"' data-ta='"ஊரக வளர்ச்சி மற்றும் மக்கள் நலனே எங்களின் முன்னுரிமை"'>
+                            "Rural development and people's welfare are our priority"
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Leader 3 -->
+                <div class="leader-card reveal delay-3">
+                    <div class="leader-badge animate-pulse" data-en="MADURAI NORTH MLA" data-ta="மதுரை வடக்கு சட்டமன்ற உறுப்பினர்">MADURAI NORTH MLA</div>
+                    <div class="leader-img-wrapper">
+                        <img src="images/tru.jpg" alt="Thiru. A. Kallanai" class="leader-img">
+                    </div>
+                    <div class="leader-info">
+                        <h3 data-en="Thiru. A. Kallanai" data-ta="திரு. அ. கல்லணை">Thiru. A. Kallanai</h3>
+                        <span class="leader-role" data-en="MLA - MADURAI NORTH (191)" data-ta="சட்டமன்ற உறுப்பினர் - மதுரை வடக்கு (191)">MLA - MADURAI NORTH (191)</span>
+                        <div class="leader-quote" data-en='"Recording a grievance is not enough; it must be monitored until resolved."' data-ta='"குறையை பதிவு செய்வது மட்டும் போதாது; அது தீர்க்கப்படும் வரை கண்காணிக்கப்பட வேண்டும்."'>
+                            "Recording a grievance is not enough; it must be monitored until resolved."
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="sub-heading" data-en="Our Operations" data-ta="எங்கள் செயல்பாடுகள்">Our Operations</span>
+                <h2 class="section-title text-gradient cinzel-font" data-en="Featured Services" data-ta="சிறப்பு சேவைகள்">Featured Services</h2>
+                <p class="section-subtitle" data-en="Advanced political tech empowering our volunteers and citizens." data-ta="எங்கள் தொண்டர்கள் மற்றும் குடிமக்களுக்கு அதிகாரம் அளிக்கும் மேம்பட்ட அரசியல் தொழில்நுட்பம்.">Advanced political tech empowering our volunteers and citizens.</p>
+            </div>
+
+            <div class="grid grid-3">
+                <div class="glass-card service-card premium-hover reveal delay-1">
+                    <div class="service-icon 3d-icon"><i data-lucide="shield-alert"></i></div>
+                    <h3 data-en="Digital Monitoring" data-ta="டிஜிட்டல் கண்காணிப்பு">Digital Monitoring</h3>
+                    <p data-en="Monitor and neutralize fake news and misinformation across social media platforms." data-ta="சமூக ஊடக தளங்களில் போலி செய்திகள் மற்றும் தவறான தகவல்களைக் கண்காணித்து நடுநிலையாக்குதல்.">Monitor and neutralize fake news and misinformation across social media platforms.</p>
+                </div>
+                <div class="glass-card service-card premium-hover reveal delay-2">
+                    <div class="service-icon 3d-icon"><i data-lucide="lock"></i></div>
+                    <h3 data-en="Cyber Protection" data-ta="சைபர் பாதுகாப்பு">Cyber Protection</h3>
+                    <p data-en="Ensuring digital security and protecting the data of our digital warriors." data-ta="டிஜிட்டல் பாதுகாப்பை உறுதி செய்தல் மற்றும் எங்கள் டிஜிட்டல் போராளிகளின் தரவைப் பாதுகாத்தல்.">Ensuring digital security and protecting the data of our digital warriors.</p>
+                </div>
+                <div class="glass-card service-card premium-hover reveal delay-3">
+                    <div class="service-icon 3d-icon"><i data-lucide="users-2"></i></div>
+                    <h3 data-en="Volunteer Management" data-ta="தொண்டர் மேலாண்மை">Volunteer Management</h3>
+                    <p data-en="Streamlined coordination for district-level and global volunteers." data-ta="மாவட்ட அளவிலான மற்றும் உலகளாவிய தொண்டர்களுக்கான ஒருங்கிணைப்பு.">Streamlined coordination for district-level and global volunteers.</p>
+                </div>
+                <div class="glass-card service-card premium-hover reveal delay-1">
+                    <div class="service-icon 3d-icon"><i data-lucide="zap"></i></div>
+                    <h3 data-en="Report System" data-ta="அறிக்கை அமைப்பு">Report System</h3>
+                    <p data-en="Instant reporting mechanism for rapid response to critical state issues." data-ta="மாநில சிக்கல்களுக்கு விரைவாக பதிலளிக்க உடனடி அறிக்கை பொறிமுறை.">Instant reporting mechanism for rapid response to critical state issues.</p>
+                </div>
+                <div class="glass-card service-card premium-hover reveal delay-2">
+                    <div class="service-icon 3d-icon"><i data-lucide="megaphone"></i></div>
+                    <h3 data-en="Campaign Support" data-ta="பிரச்சார ஆதரவு">Campaign Support</h3>
+                    <p data-en="Digital tools for managing and executing targeted political campaigns." data-ta="இலக்கு வைக்கப்பட்ட அரசியல் பிரச்சாரங்களை நிர்வகிப்பதற்கான டிஜிட்டல் கருவிகள்.">Digital tools for managing and executing targeted political campaigns.</p>
+                </div>
+                <div class="glass-card service-card premium-hover reveal delay-3">
+                    <div class="service-icon 3d-icon"><i data-lucide="globe"></i></div>
+                    <h3 data-en="Community Development" data-ta="சமூக மேம்பாடு">Community Development</h3>
+                    <p data-en="Grassroots public engagement utilizing tech-driven solutions." data-ta="தொழில்நுட்பம் சார்ந்த தீர்வுகளைப் பயன்படுத்தி அடிமட்ட பொது ஈடுபாடு.">Grassroots public engagement utilizing tech-driven solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workflow Section -->
+    <section id="workflow" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="sub-heading" data-en="Process" data-ta="செயல்முறை">Process</span>
+                <h2 class="section-title text-gradient cinzel-font" data-en="How We Work" data-ta="நாம் எவ்வாறு செயல்படுகிறோம்">How We Work</h2>
+            </div>
+
+            <div class="workflow-modern-grid">
+                <!-- Step 1 -->
+                <div class="workflow-modern-card glass-card reveal delay-1 premium-hover">
+                    <div class="step-badge animate-pulse">01</div>
+                    <div class="workflow-icon"><i data-lucide="user-plus"></i></div>
+                    <h4 data-en="Register" data-ta="பதிவு">Register</h4>
+                    <p data-en="Join our movement" data-ta="எங்கள் இயக்கத்தில் சேரவும்">Join our movement</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="workflow-modern-card glass-card reveal delay-2 premium-hover">
+                    <div class="step-badge animate-pulse">02</div>
+                    <div class="workflow-icon"><i data-lucide="shield-check"></i></div>
+                    <h4 data-en="Verification" data-ta="சரிபார்த்தல்">Verification</h4>
+                    <p data-en="Identity confirmed" data-ta="அடையாளம் உறுதிப்படுத்தப்பட்டது">Identity confirmed</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="workflow-modern-card glass-card reveal delay-3 premium-hover">
+                    <div class="step-badge animate-pulse">03</div>
+                    <div class="workflow-icon"><i data-lucide="book-open"></i></div>
+                    <h4 data-en="Training" data-ta="பயிற்சி">Training</h4>
+                    <p data-en="Political education" data-ta="அரசியல் கல்வி">Political education</p>
+                </div>
+                <!-- Step 4 -->
+                <div class="workflow-modern-card glass-card reveal delay-4 premium-hover">
+                    <div class="step-badge animate-pulse">04</div>
+                    <div class="workflow-icon"><i data-lucide="map-pin"></i></div>
+                    <h4 data-en="Assign District" data-ta="மாவட்டம் ஒதுக்கீடு">Assign District</h4>
+                    <p data-en="Operational tasks" data-ta="செயல்பாட்டு பணிகள்">Operational tasks</p>
+                </div>
+                <!-- Step 5 -->
+                <div class="workflow-modern-card glass-card reveal delay-5 premium-hover">
+                    <div class="step-badge animate-pulse">05</div>
+                    <div class="workflow-icon"><i data-lucide="search"></i></div>
+                    <h4 data-en="Monitor" data-ta="கண்காணிப்பை">Monitor</h4>
+                    <p data-en="Observe developments" data-ta="வளர்ச்சிகளை கவனியுங்கள்">Observe developments</p>
+                </div>
+                <!-- Step 6 -->
+                <div class="workflow-modern-card glass-card reveal delay-6 premium-hover">
+                    <div class="step-badge animate-pulse">06</div>
+                    <div class="workflow-icon"><i data-lucide="file-text"></i></div>
+                    <h4 data-en="Submit Reports" data-ta="அறிக்கை சமர்ப்பி">Submit Reports</h4>
+                    <p data-en="Detailed insights" data-ta="விரிவான நுண்ணறிவு">Detailed insights</p>
+                </div>
+                <!-- Step 7 -->
+                <div class="workflow-modern-card glass-card reveal delay-7 premium-hover">
+                    <div class="step-badge animate-pulse">07</div>
+                    <div class="workflow-icon"><i data-lucide="activity"></i></div>
+                    <h4 data-en="Action" data-ta="நடவடிக்கை">Action</h4>
+                    <p data-en="Review and execute" data-ta="மதிப்பாய்வு செய்து செயல்படுத்துங்கள்">Review and execute</p>
+                </div>
+                <!-- Step 8 -->
+                <div class="workflow-modern-card glass-card reveal delay-8 premium-hover">
+                    <div class="step-badge animate-pulse">08</div>
+                    <div class="workflow-icon"><i data-lucide="award"></i></div>
+                    <h4 data-en="Recognition" data-ta="அங்கீகாரம்">Recognition</h4>
+                    <p data-en="Leaderboard rewards" data-ta="லீடர்போர்டு வெகுமதிகள்">Leaderboard rewards</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Monitoring Dashboard -->
+    <section id="monitoring" class="section-padding bg-darker">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="sub-heading" data-en="Live Operations" data-ta="நேரடி செயல்பாடுகள்">Live Operations</span>
+                <h2 class="section-title text-gradient cinzel-font" data-en="Monitoring Dashboard" data-ta="கண்காணிப்பு குழு">Monitoring Dashboard</h2>
+            </div>
+
+            <div class="monitoring-features-grid mb-4">
+                <div class="glass-card feature-glass-card premium-hover reveal delay-1">
+                    <h3 class="feature-title" style="color: var(--royal-red); text-shadow: 0 0 10px rgba(179,0,0,0.5);">24/7</h3>
+                    <p class="feature-subtitle" data-en="GRIEVANCE INTAKE" data-ta="குறை கேட்பு">GRIEVANCE INTAKE</p>
+                </div>
+                <div class="glass-card feature-glass-card premium-hover reveal delay-2">
+                    <h3 class="feature-title" style="color: var(--royal-red); text-shadow: 0 0 10px rgba(179,0,0,0.5);">Ward</h3>
+                    <p class="feature-subtitle" data-en="LEVEL MONITORING" data-ta="நிலை கண்காணிப்பு">LEVEL MONITORING</p>
+                </div>
+                <div class="glass-card feature-glass-card premium-hover reveal delay-3">
+                    <h3 class="feature-title" style="color: var(--royal-red); text-shadow: 0 0 10px rgba(179,0,0,0.5);">Structured</h3>
+                    <p class="feature-subtitle" data-en="COMPLAINT ROUTING" data-ta="புகார் வழியனுப்புதல்">COMPLAINT ROUTING</p>
+                </div>
+                <div class="glass-card feature-glass-card premium-hover reveal delay-4">
+                    <h3 class="feature-title" style="color: var(--royal-red); text-shadow: 0 0 10px rgba(179,0,0,0.5);">Live</h3>
+                    <p class="feature-subtitle" data-en="STATUS TRACKING" data-ta="நிலை கண்காணிப்பு">STATUS TRACKING</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Volunteers Section -->
+    <section id="volunteers" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="sub-heading" data-en="Join Us" data-ta="எங்களுடன் இணையுங்கள்">Join Us</span>
+                <h2 class="section-title text-gradient cinzel-font" data-en="TVK Virtual Warriors" data-ta="TVK மெய்நிகர் போராளிகள்">TVK Virtual Warriors</h2>
+            </div>
+
+            <div class="volunteer-roles-grid">
+                <!-- Card 1 -->
+                <div class="volunteer-role-card glass-card reveal delay-1">
+                    <div class="role-icon-wrapper">
+                        <div class="role-icon"><i data-lucide="map"></i></div>
+                        <div class="role-dot"></div>
+                    </div>
+                    <div class="role-content">
+                        <h4 data-en="Ward Coordinator" data-ta="வார்டு ஒருங்கிணைப்பாளர்">Ward Coordinator</h4>
+                        <span class="role-subtitle" data-en="Ward Coordinator" data-ta="வார்டு ஒருங்கிணைப்பாளர்">Ward Coordinator</span>
+                        <p data-en="Coordinates ward grievances and forwards to the grievance desk" data-ta="வார்டு குறைகளை ஒருங்கிணைத்து குறை தீர்க்கும் மையத்திற்கு அனுப்புகிறார்">Coordinates ward grievances and forwards to the grievance desk</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="volunteer-role-card glass-card reveal delay-2">
+                    <div class="role-icon-wrapper">
+                        <div class="role-icon"><i data-lucide="users"></i></div>
+                        <div class="role-dot"></div>
+                    </div>
+                    <div class="role-content">
+                        <h4 data-en="Area Representative" data-ta="பகுதி பிரதிநிதி">Area Representative</h4>
+                        <span class="role-subtitle" data-en="Area Representative" data-ta="பகுதி பிரதிநிதி">Area Representative</span>
+                        <p data-en="Citizen outreach, location verification, follow-up support" data-ta="குடிமக்கள் தொடர்பு, இருப்பிட சரிபார்ப்பு, பின்தொடர்தல் ஆதரவு">Citizen outreach, location verification, follow-up support</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="volunteer-role-card glass-card reveal delay-3">
+                    <div class="role-icon-wrapper">
+                        <div class="role-icon"><i data-lucide="camera"></i></div>
+                        <div class="role-dot"></div>
+                    </div>
+                    <div class="role-content">
+                        <h4 data-en="Field Volunteer" data-ta="கள தொண்டர்">Field Volunteer</h4>
+                        <span class="role-subtitle" data-en="Field Volunteer" data-ta="கள தொண்டர்">Field Volunteer</span>
+                        <p data-en="Photo collection, ground updates, urgency reporting" data-ta="புகைப்பட சேகரிப்பு, கள புதுப்பிப்புகள், அவசர அறிக்கை">Photo collection, ground updates, urgency reporting</p>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="volunteer-role-card glass-card reveal delay-1">
+                    <div class="role-icon-wrapper">
+                        <div class="role-icon"><i data-lucide="headset"></i></div>
+                        <div class="role-dot"></div>
+                    </div>
+                    <div class="role-content">
+                        <h4 data-en="Support Team" data-ta="ஆதரவு குழு">Support Team</h4>
+                        <span class="role-subtitle" data-en="Support Team" data-ta="ஆதரவு குழு">Support Team</span>
+                        <p data-en="Data entry, citizen callback, status updates, escalation support" data-ta="தரவு உள்ளீடு, குடிமக்கள் அழைப்பு, நிலை புதுப்பிப்புகள்">Data entry, citizen callback, status updates, escalation support</p>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div class="volunteer-role-card glass-card reveal delay-2">
+                    <div class="role-icon-wrapper">
+                        <div class="role-icon"><i data-lucide="inbox"></i></div>
+                        <div class="role-dot"></div>
+                    </div>
+                    <div class="role-content">
+                        <h4 data-en="Grievance Desk" data-ta="குறை தீர்க்கும் மையம்">Grievance Desk</h4>
+                        <span class="role-subtitle" data-en="Grievance Desk" data-ta="குறை தீர்க்கும் மையம்">Grievance Desk</span>
+                        <p data-en="Petition registration, department routing, follow-up" data-ta="மனு பதிவு, துறை அனுப்புதல், பின்தொடர்தல்">Petition registration, department routing, follow-up</p>
+                    </div>
+                </div>
+                <!-- Card 6 -->
+                <div class="volunteer-role-card glass-card reveal delay-3">
+                    <div class="role-icon-wrapper">
+                        <div class="role-icon"><i data-lucide="smartphone"></i></div>
+                        <div class="role-dot"></div>
+                    </div>
+                    <div class="role-content">
+                        <h4 data-en="Digital Access" data-ta="டிஜிட்டல் அணுகல்">Digital Access</h4>
+                        <span class="role-subtitle" data-en="Digital Access" data-ta="டிஜிட்டல் அணுகல்">Digital Access</span>
+                        <p data-en="Mobile / WhatsApp registration and tracking" data-ta="மொபைல் / வாட்ஸ்அப் பதிவு மற்றும் கண்காணிப்பு">Mobile / WhatsApp registration and tracking</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding bg-darker">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="sub-heading" data-en="Get In Touch" data-ta="தொடர்பில் இருங்கள்">Get In Touch</span>
+                <h2 class="section-title text-gradient cinzel-font" data-en="Contact Us" data-ta="தொடர்புக்கு">Contact Us</h2>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Info & Map -->
+                <div class="contact-info glass-card reveal-left">
+                    <div class="contact-item">
+                        <i data-lucide="map-pin" class="icon-gold"></i>
+                        <div>
+                            <h4 data-en="Office Address" data-ta="அலுவலக முகவரி">Office Address</h4>
+                            <p>TVK Headquarters, Chennai, Tamil Nadu</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i data-lucide="phone" class="icon-gold"></i>
+                        <div>
+                            <h4 data-en="Phone" data-ta="தொலைபேசி">Phone</h4>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i data-lucide="mail" class="icon-gold"></i>
+                        <div>
+                            <h4 data-en="Email" data-ta="மின்னஞ்சல்">Email</h4>
+                            <p>contact@tvk-movement.org</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links mt-4">
+                        <a href="#" class="social-btn"><i data-lucide="facebook"></i></a>
+                        <a href="#" class="social-btn"><i data-lucide="twitter"></i></a>
+                        <a href="#" class="social-btn"><i data-lucide="instagram"></i></a>
+                        <a href="#" class="social-btn"><i data-lucide="youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Contact Form (Native HTML Form) -->
+                <div class="contact-form glass-card reveal-right delay-1">
+                    <h3 class="mb-4 text-gradient" data-en="Send us a message" data-ta="எங்களுக்கு ஒரு செய்தியை அனுப்பவும்">Send us a message</h3>
+                    <form id="contactForm" class="native-contact-form">
+                        <div class="form-group">
+                            <label data-en="Your Name" data-ta="உங்கள் பெயர்">Your Name</label>
+                            <input type="text" class="premium-input" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label data-en="Email Address" data-ta="மின்னஞ்சல் முகவரி">Email Address</label>
+                            <input type="email" class="premium-input" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label data-en="Message" data-ta="செய்தி">Message</label>
+                            <textarea class="premium-input" rows="4" required placeholder="How can we help?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary premium-hover w-100 mt-2">
+                            <i data-lucide="send"></i>
+                            <span data-en="Send Message" data-ta="செய்தி அனுப்பு">Send Message</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="premium-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo mb-4">
+                    <img src="images/7f9151231551781.688b2e683d71f.webp" alt="TVK Logo" class="logo-img">
+                    <span class="text-gradient">TVK</span>
+                </a>
+                <p data-en="Global Digital Movement Platform for a stronger Tamil Nadu." data-ta="வலுவான தமிழ்நாட்டிற்கான உலகளாவிய டிஜிட்டல் இயக்க தளம்.">Global Digital Movement Platform for a stronger Tamil Nadu.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4 data-en="Quick Links" data-ta="விரைவு இணைப்புகள்">Quick Links</h4>
+                <ul>
+                    <li><a href="#about" data-en="About Us" data-ta="எங்களைப் பற்றி">About Us</a></li>
+                    <li><a href="#services" data-en="Services" data-ta="சேவைகள்">Services</a></li>
+                    <li><a href="#workflow" data-en="Workflow" data-ta="பணிமுறை">Workflow</a></li>
+                    <li><a href="#volunteers" data-en="Join Us" data-ta="எங்களுடன் இணையுங்கள்">Join Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4 data-en="Resources" data-ta="வளங்கள்">Resources</h4>
+                <ul>
+                    <li><a href="#" data-en="FAQ" data-ta="அடிக்கடி கேட்கப்படும் கேள்விகள்">FAQ</a></li>
+                    <li><a href="#" data-en="Privacy Policy" data-ta="தனியுரிமைக் கொள்கை">Privacy Policy</a></li>
+                    <li><a href="#" data-en="Terms of Service" data-ta="சேவை விதிமுறைகள்">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Tamilaga Vettri Kazhagam. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+
+    <!-- Floating Actions -->
+    <div class="floating-actions">
+        <a href="https://wa.me/919876543210" target="_blank" class="float-btn whatsapp" title="WhatsApp Us">
+            <i data-lucide="message-circle"></i>
+        </a>
+        <a href="tel:+919876543210" class="float-btn phone" title="Call Us">
+            <i data-lucide="phone-call"></i>
+        </a>
+        <button id="back-to-top" class="float-btn top" title="Back to Top">
+            <i data-lucide="chevron-up"></i>
+        </button>
+    </div>
+
+    <!-- Grievance Modal -->
+    <div id="grievanceModal" class="modal">
+        <div class="modal-content premium-modal">
+            <span class="close-btn" onclick="closeGrievanceModal()">&times;</span>
+            <div class="modal-header">
+                <div class="modal-icon"><i data-lucide="shield-alert"></i></div>
+                <h2 class="text-gradient cinzel-font" data-en="Submit Grievance" data-ta="உங்கள் குறைகளை சமர்ப்பிக்க">Submit Grievance</h2>
+                <p class="modal-subtitle" data-en="Your information is secure and confidential." data-ta="உங்கள் தகவல் பாதுகாப்பானது.">Your information is secure and confidential.</p>
+            </div>
+            
+            <form class="grievance-form" onsubmit="event.preventDefault(); alert('Grievance Submitted Successfully!'); closeGrievanceModal();">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label data-en="Full Name" data-ta="முழு பெயர்">Full Name</label>
+                        <input type="text" class="premium-input" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label data-en="Phone Number" data-ta="தொலைபேசி எண்">Phone Number</label>
+                        <input type="tel" class="premium-input" placeholder="+91" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label data-en="District" data-ta="மாவட்டம்">District</label>
+                    <select class="premium-input" required>
+                        <option value="" disabled selected>Select your district</option>
+                        <option value="chennai">Chennai</option>
+                        <option value="madurai">Madurai</option>
+                        <option value="coimbatore">Coimbatore</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label data-en="Issue Description" data-ta="பிரச்சனை விளக்கம்">Issue Description</label>
+                    <textarea class="premium-input" rows="4" placeholder="Briefly describe the issue..." required></textarea>
+                </div>
+                
+                <button type="submit" class="btn action-btn-red premium-hover submit-full-btn">
+                    <span data-en="Submit Report" data-ta="இப்போது சமர்ப்பிக்கவும்">Submit Report</span>
+                    <i data-lucide="send" style="width: 20px; height: 20px;"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
