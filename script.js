@@ -12,9 +12,10 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 500);
     }, 1000); // Give a 1s artificial delay to show the premium loader
 
-    // --- 2. Header & Mobile Menu ---
+    // --- 2. Header & Left Sidebar Menu ---
     const header = document.getElementById('header');
     const menuBtn = document.getElementById('menu-btn');
+    const closeMenuBtn = document.getElementById('close-menu-btn');
     const navLinks = document.getElementById('nav-links');
     
     window.addEventListener('scroll', () => {
@@ -26,18 +27,19 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     menuBtn.addEventListener('click', () => {
-        navLinks.classList.toggle('active');
-        const icon = navLinks.classList.contains('active') ? 'x' : 'menu';
-        menuBtn.innerHTML = `<i data-lucide="${icon}"></i>`;
-        lucide.createIcons();
+        navLinks.classList.add('active');
     });
+    
+    if (closeMenuBtn) {
+        closeMenuBtn.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+        });
+    }
 
-    // Close mobile menu when clicking a link
+    // Close menu when clicking a link
     navLinks.querySelectorAll('a').forEach(link => {
         link.addEventListener('click', () => {
             navLinks.classList.remove('active');
-            menuBtn.innerHTML = `<i data-lucide="menu"></i>`;
-            lucide.createIcons();
         });
     });
 
@@ -184,6 +186,10 @@ document.addEventListener('DOMContentLoaded', () => {
     if (statsSection) {
         counterObserver.observe(statsSection);
     }
+    const memberSection = document.getElementById('membership');
+    if (memberSection) {
+        counterObserver.observe(memberSection);
+    }
 
     // --- 6. Back to Top Button ---
     const backToTopBtn = document.getElementById('back-to-top');
@@ -246,8 +252,97 @@ function closeGrievanceModal() {
 
 // Close modal when clicking outside of it
 window.addEventListener('click', (e) => {
-    const modal = document.getElementById('grievanceModal');
-    if (e.target === modal) {
+    const grievanceModal = document.getElementById('grievanceModal');
+    const registrationModal = document.getElementById('registrationModal');
+    if (e.target === grievanceModal) {
         closeGrievanceModal();
+    }
+    if (e.target === registrationModal) {
+        closeRegistrationModal();
+    }
+});
+
+function openRegistrationModal() {
+    const modal = document.getElementById('registrationModal');
+    if (modal) {
+        modal.classList.add('show');
+        document.body.style.overflow = 'hidden';
+        lucide.createIcons();
+    }
+}
+
+function closeRegistrationModal() {
+    const modal = document.getElementById('registrationModal');
+    if (modal) {
+        modal.classList.remove('show');
+        document.body.style.overflow = 'auto';
+    }
+}
+
+// --- Membership Portal Logic ---
+document.addEventListener('DOMContentLoaded', () => {
+    const membershipLoginForm = document.getElementById('membershipLoginForm');
+    if (membershipLoginForm) {
+        membershipLoginForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert("Login successful! Welcome to the TVK Member Portal.");
+            membershipLoginForm.reset();
+        });
+    }
+
+    const forgotLink = document.querySelector('.forgot-link');
+    if (forgotLink) {
+        forgotLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            alert("A password reset link has been sent to your registered mobile number.");
+        });
+    }
+
+    const registerBtn = document.querySelector('.login-footer .btn');
+    if (registerBtn) {
+        registerBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            openRegistrationModal();
+        });
+    }
+
+    // Handle Registration Form via AJAX
+    const registrationForm = document.getElementById('registrationForm');
+    if (registrationForm) {
+        registrationForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button[type="submit"]');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = `<i data-lucide="loader" class="animate-spin" style="width:20px;height:20px;"></i> <span>Processing...</span>`;
+            lucide.createIcons();
+
+            const formData = new FormData(this);
+
+            fetch('register.php', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => {
+                if (!response.ok) throw new Error("Network response was not ok");
+                return response.json();
+            })
+            .then(data => {
+                if (data.status === 'success') {
+                    alert(`Registration Successful! Your Member ID is: ${data.member_id}`);
+                    this.reset();
+                    closeRegistrationModal();
+                } else {
+                    alert(`Error: ${data.message}`);
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                alert("An error occurred. Please ensure your local server is running (e.g. XAMPP) and the database is configured.");
+            })
+            .finally(() => {
+                btn.innerHTML = originalText;
+                lucide.createIcons();
+            });
+        });
     }
 });
